@@ -4,288 +4,226 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101710">
 
     <title>Jemputan Kahwin | Misi Cinta</title>
 
-    <!-- Sambungan fail reka bentuk -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- SKRIN PEMBUKAAN MISI CINTA -->
-<div id="missionIntro">
+    <!-- SKRIN PEMBUKAAN MISI CINTA -->
+    <div id="missionIntro">
+        <div class="intro-content">
+            <p class="intro-label">ANDA MENERIMA SATU MISI ISTIMEWA</p>
 
-    <div class="intro-content">
+            <h1>MISI <span>CINTA</span></h1>
 
-        <p class="intro-label">
-            ANDA MENERIMA SATU MISI ISTIMEWA
-        </p>
+            <p class="intro-description">
+                Tekan bom untuk membuka jemputan anda
+            </p>
 
-        <h1>MISI <span>CINTA</span></h1>
+            <button id="bombButton" type="button" aria-label="Buka jemputan">
+                <img src="images/misi-cinta-bomb.png"
+                     alt="Bom Misi Cinta">
+            </button>
 
-        <p class="intro-description">
-            Tekan bom untuk membuka jemputan anda
-        </p>
-
-        <button id="bombButton" type="button">
-            <img
-                src="misi-cinta-bomb.png"
-                alt="Tekan untuk masuk ke Misi Cinta">
-        </button>
-
-        <p class="intro-footer">
-            ERIC & HADDAH • 27 MAC 2027
-        </p>
-
-    </div>
-
-    <div id="explosionEffect"></div>
-
-</div>
-
-
-    <!-- HEADER WEBSITE -->
-    <header>
-        <div class="logo">
-            MISI <span>CINTA</span>
+            <p class="intro-footer">
+                ERIC & HADDAH • 27 MAC 2027
+            </p>
         </div>
 
-        <button id="musicBtn">
-            ♫ MUZIK OFF
-        </button>
+        <div id="explosionEffect"></div>
+    </div>
+
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">MISI <span>CINTA</span></div>
+
+        <button id="musicBtn" type="button">♫ MUZIK OFF</button>
     </header>
 
 
-<a href="https://ainnalfatihah.github.io/PUBG_Wedding_Invitation/"
-   class="mission-bomb-button">
-    <img src="images/misi-cinta-bomb.png"
-         alt="Tekan untuk masuk ke Misi Cinta">
-</a>
+    <main>
 
-  
-<!-- HALAMAN UTAMA -->
-<main>
+        <!-- HALAMAN UTAMA -->
+        <section class="hero" id="home">
 
-    <section class="hero" id="home">
+            <div class="hero-overlay"></div>
 
-        <!-- PUBG AIRPLANE ANIMATION -->
-        <div class="airplane-animation">
-            ✈
-        </div>
+            <div class="airplane-animation">✈</div>
 
-        <!-- TAJUK UTAMA -->
-        <p class="tag">
-            ★ MISI ISTIMEWA BATTLEGROUNDS ★
-        </p>
+            <div class="hero-content">
+                <p class="tag">★ MISI ISTIMEWA BATTLEGROUNDS ★</p>
 
-        <h1>
-            WINNER<br>
-            WINNER<br>
-            <span>MISI CINTA BERJAYA!</span>
-        </h1>
+                <h1>
+                    WINNER<br>
+                    WINNER<br>
+                    <span>MISI CINTA BERJAYA!</span>
+                </h1>
 
-        <p class="subtitle">
-            DUA HATI. SATU PASUKAN.
-            SATU PERJALANAN SELAMANYA.
-        </p>
+                <p class="subtitle">
+                    DUA HATI. SATU PASUKAN.
+                    SATU PERJALANAN SELAMANYA.
+                </p>
 
-        <!-- NAMA PENGANTIN -->
-        <div class="couple">
+                <div class="couple">
+                    <h2 id="brideGroom">NAMA PENGANTIN</h2>
+                    <p id="weddingDate">TARIKH MAJLIS</p>
+                </div>
 
-            <h2 id="brideGroom">
-                NAMA PENGANTIN
-            </h2>
+                <button id="startBtn" type="button">
+                    ▶ MULAKAN MISI
+                </button>
 
-            <p id="weddingDate">
-                TARIKH MAJLIS
-            </p>
+                <p class="small">MISI SETERUSNYA BERMULA DI SINI</p>
+            </div>
 
-        </div>
+            <!-- GAMBAR PASANGAN PUBG -->
+            <div class="pubg-couple">
+                <img src="images/pubg-couple.png"
+                     alt="Pasangan pengantin PUBG">
+            </div>
 
-        <!-- BUTANG MULAKAN MISI -->
-        <button id="startBtn">
-            ▶ MULAKAN MISI
-        </button>
+        </section>
 
-        <p class="small">
-            MISI SETERUSNYA BERMULA DI SINI
-        </p>
-
-        <!-- GAMBAR PASANGAN PUBG -->
-        <div class="pubg-couple">
-            <img
-                src="pubg-couple.png"
-                alt="Pasangan pengantin PUBG">
-        </div>
-
-    </section>
 
         <!-- MAKLUMAT MAJLIS -->
         <section class="details" id="details">
 
-            <p class="tag">01 / TAKLIMAT MISI</p>
+            <div class="section-content">
 
-            <h2>MISI MENUJU CINTA</h2>
+                <p class="tag">01 / TAKLIMAT MISI</p>
 
-            <!-- JEMPUTAN DARIPADA IBU BAPA -->
-<div class="parent-invitation">
+                <h2 class="section-title">MISI MENUJU CINTA</h2>
 
-      <div class="bismillah">
-        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-    </div>
+                <!-- JEMPUTAN IBU BAPA -->
+                <div class="parent-invitation">
 
-    <p>
-        Dengan penuh hormat dan sukacitanya, kami
-    </p>
+                    <div class="bismillah">
+                        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                    </div>
 
-    <h3>ZAMZURI BIN HUSAIN 
-        & 
-        NOR AZILA BINTI TALIB</h3>
+                    <p>Dengan penuh hormat dan sukacitanya, kami</p>
 
-    <p>
-        menjemput Dato'/Datin/Tuan/Puan/Encik/Cik
-        seisi keluarga ke majlis perkahwinan puteri kami
-    </p>
+                    <h3>
+                        ZAMZURI BIN HUSAIN
+                        <span>&</span>
+                        NOR AZILA BINTI TALIB
+                    </h3>
 
-    <h2>NURUL HADDAH BINTI ZAMZURI</h2>
+                    <p>
+                        menjemput Dato'/Datin/Tuan/Puan/Encik/Cik
+                        seisi keluarga ke majlis perkahwinan puteri kami
+                    </p>
 
-    <p>bersama pasangannya</p>
+                    <h2>NURUL HADDAH BINTI ZAMZURI</h2>
 
-    <h2>MUHAMMAD ZULKHAIRIE BIN MOHAMMAD ZU</h2>
+                    <p>bersama pasangannya</p>
 
-    <div class="invitation-divider"></div>
+                    <h2>MUHAMMAD ZULKHAIRIE BIN MOHAMMAD ZU</h2>
 
-   <!-- <p class="invitation-label">DOA SELAMAT</p>-->
+                    <div class="invitation-divider"></div>
 
-    <div class="arabic-doa">
-        اللَّهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا
-        وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ
-    </div>
+                    <div class="arabic-doa">
+                        اللَّهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا
+                        وَاجْمَعْ بَيْنَهُمَا فِي خَيْرٍ
+                    </div>
 
-    <p class="doa-translation">
-        Ya Allah, berkatilah kedua-dua mempelai ini,
-        limpahkanlah rahmat dan kasih sayang-Mu
-        kepada mereka, serta satukanlah hati mereka
-        dalam kebaikan. Kurniakanlah rumah tangga
-        yang sakinah, mawaddah wa rahmah.
-    </p>
+                    <p class="doa-translation">
+                        Ya Allah, berkatilah kedua-dua mempelai ini,
+                        limpahkanlah rahmat dan kasih sayang-Mu
+                        kepada mereka, serta satukanlah hati mereka
+                        dalam kebaikan. Kurniakanlah rumah tangga
+                        yang sakinah, mawaddah wa rahmah.
+                    </p>
 
-    <p class="doa-amin">Amin Ya Rabbal Alamin.</p>
+                    <p class="doa-amin">Amin Ya Rabbal Alamin.</p>
 
-</div>
+                </div>
 
-            <div class="info">
 
-                <h3>📅 TARIKH & MASA</h3>
+                <!-- TARIKH -->
+                <div class="info">
+                    <h3>📅 TARIKH & MASA</h3>
+                    <p id="dateInfo">Akan dikemaskini</p>
+                </div>
 
-                <p id="dateInfo">
-                    Akan dikemaskini
-                </p>
+                <!-- LOKASI -->
+                <div class="info">
+                    <h3>📍 LOKASI PERTEMPURAN</h3>
+                    <p id="venueInfo">Lokasi majlis</p>
+                </div>
+
+                <!-- COUNTDOWN -->
+                <h2 class="countdown-title">
+                    DETIK MENUJU HARI BAHAGIA
+                </h2>
+
+                <div id="countdown">Sedang mengira...</div>
+
+                <a id="mapLink" href="#" target="_blank"
+                   rel="noopener noreferrer">
+                    📍 LIHAT LOKASI MAJLIS
+                </a>
 
             </div>
-
-            <div class="info">
-
-                <h3>📍 LOKASI PERTEMPURAN</h3>
-
-                <p id="venueInfo">
-                    Lokasi majlis
-                </p>
-
-            </div>
-
-            <h2>DETIK MENUJU HARI BAHAGIA</h2>
-
-            <div id="countdown">
-                Sedang mengira...
-            </div>
-
-            <a id="mapLink" href="#" target="_blank">
-                📍 LIHAT LOKASI MAJLIS
-            </a>
-
         </section>
 
 
         <!-- RSVP -->
         <section class="rsvp" id="rsvp">
 
-            <p class="tag">02 / PENDAFTARAN SKUAD</p>
+            <div class="section-content">
 
-            <h2>ADAKAH ANDA SEDIA MENYERTAI MISI INI?</h2>
+                <p class="tag">02 / PENDAFTARAN SKUAD</p>
 
-            <p>
-                Kehadiran anda merupakan hadiah
-                yang sangat bermakna buat kami.
-            </p>
+                <h2>ADAKAH ANDA SEDIA MENYERTAI MISI INI?</h2>
 
-            <form id="rsvpForm">
+                <p class="rsvp-description">
+                    Kehadiran anda merupakan hadiah
+                    yang sangat bermakna buat kami.
+                </p>
 
-                <label for="guestName">
-                    NAMA TETAMU
-                </label>
+                <form id="rsvpForm">
 
-                <input
-                    type="text"
-                    id="guestName"
-                    placeholder="Masukkan nama penuh"
-                    required
-                >
+                    <label for="guestName">NAMA TETAMU</label>
+                    <input type="text" id="guestName"
+                           placeholder="Masukkan nama penuh" required>
 
-                <label for="attendance">
-                    STATUS KEHADIRAN
-                </label>
+                    <label for="attendance">STATUS KEHADIRAN</label>
+                    <select id="attendance">
+                        <option value="Hadir">✓ YA! SAYA AKAN HADIR</option>
+                        <option value="Tidak Hadir">✕ MAAF, SAYA TIDAK DAPAT HADIR</option>
+                    </select>
 
-                <select id="attendance">
+                    <label for="pax">JUMLAH KEHADIRAN</label>
+                    <select id="pax">
+                        <option value="1">1 orang</option>
+                        <option value="2">2 orang</option>
+                        <option value="3">3 orang</option>
+                        <option value="4">4 orang</option>
+                        <option value="5">5 orang</option>
+                    </select>
 
-                    <option value="Hadir">
-                        ✓ YA! SAYA AKAN HADIR
-                    </option>
+                    <label for="message">UCAPAN BUAT PENGANTIN</label>
+                    <textarea id="message"
+                              placeholder="Tinggalkan ucapan anda di sini..."></textarea>
 
-                    <option value="Tidak Hadir">
-                        ✕ MAAF, SAYA TIDAK DAPAT HADIR
-                    </option>
+                    <button type="submit">HANTAR RSVP</button>
 
-                </select>
+                </form>
 
-                <label for="pax">
-                    JUMLAH KEHADIRAN
-                </label>
+                <p id="response" aria-live="polite"></p>
 
-                <select id="pax">
-
-                    <option value="1">1 orang</option>
-                    <option value="2">2 orang</option>
-                    <option value="3">3 orang</option>
-                    <option value="4">4 orang</option>
-                    <option value="5">5 orang</option>
-
-                </select>
-
-                <label for="message">
-                    UCAPAN BUAT PENGANTIN
-                </label>
-
-                <textarea
-                    id="message"
-                    placeholder="Tinggalkan ucapan anda di sini..."
-                ></textarea>
-
-                <button type="submit">
-                    HANTAR PENGESAHAN
-                </button>
-
-            </form>
-
-            <p id="response"></p>
-
+            </div>
         </section>
 
 
         <!-- PENUTUP -->
         <footer>
-
             <h2>MISI CINTA BERJAYA!</h2>
 
             <p>
@@ -296,7 +234,6 @@
             <p class="footer-small">
                 DUA HATI • SATU CINTA • SELAMANYA
             </p>
-
         </footer>
 
     </main>
