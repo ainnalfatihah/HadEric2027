@@ -20,6 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const brideGroom = document.getElementById("brideGroom");
     const weddingDate = document.getElementById("weddingDate");
     const dateInfo = document.getElementById("dateInfo");
+    const dayInfo = document.getElementById("dayInfo");
     const venueInfo = document.getElementById("venueInfo");
     const mapLink = document.getElementById("mapLink");
 

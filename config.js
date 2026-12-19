@@ -18,13 +18,13 @@ const wedding = {
     date: "2027-03-27T11:00:00+08:00",
 
     dateDisplay: "27 MAC 2027",
-
+    dayDisplay: "Sabtu",
     timeDisplay: "11.00 PAGI - 4.00 PETANG",
 
 
     // LOKASI MAJLIS
 
-        address: "KAMPUNG MERANG",
+        address: "146, KAMPUNG GONG TENGAH MERANG, 21010, SETIU, TERENGGANU",
 
     // GOOGLE MAPS
 
