@@ -813,3 +813,30 @@ footer p {
 .airdrop-parachute {
     z-index: 4;
 }
+
+
+/* PUBG WEDDING COUPLE */
+.pubg-couple {
+    position: absolute;
+    right: 3%;
+    bottom: 0;
+    width: 350px;
+    z-index: 4;
+    pointer-events: none;
+}
+
+.pubg-couple img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .pubg-couple {
+        width: 190px;
+        right: 0;
+        bottom: 0;
+    }
+}
