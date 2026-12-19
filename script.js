@@ -224,3 +224,34 @@ rsvpForm.addEventListener("submit", async function(event) {
 console.log("PUBG WEDDING INVITATION BERJAYA DIMUATKAN!");
 
 console.log("Selamat datang ke Misi Cinta!");
+/* =====================================
+   MISI CINTA - BOMB INTRO INTERACTION
+===================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const missionIntro = document.getElementById("missionIntro");
+    const bombButton = document.getElementById("bombButton");
+
+    if (!missionIntro || !bombButton) return;
+
+    bombButton.addEventListener("click", function () {
+
+        if (missionIntro.classList.contains("detonating")) return;
+
+        missionIntro.classList.add("detonating");
+        bombButton.disabled = true;
+
+        // Mainkan muzik jika fungsi playMusic tersedia
+        if (typeof playMusic === "function") {
+            playMusic();
+        }
+
+        // Tutup intro selepas animasi
+        setTimeout(function () {
+            missionIntro.classList.add("hidden");
+        }, 900);
+
+    });
+
+});

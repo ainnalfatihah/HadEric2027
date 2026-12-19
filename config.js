@@ -8,7 +8,7 @@ const wedding = {
 
     // MAKLUMAT PENGANTIN
       bride: "HADDAH",
-          groom: "ERIK",
+          groom: "ERIC",
 
       // TARIKH DAN MASA MAJLIS
 

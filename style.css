@@ -87,7 +87,7 @@ header button {
 
 .hero {
     min-height: 750px;
-    height: 100vh;
+    min-height: 100vh;
 
     display: flex;
     flex-direction: column;
@@ -101,18 +101,15 @@ header button {
 
     background:
         linear-gradient(
-            rgba(5, 12, 6, 0.65),
-            rgba(5, 12, 6, 0.85)
+            rgba(5, 18, 10, 0.65),
+            rgba(5, 18, 10, 0.85)
         ),
-        url("https://images.unsplash.com/photo-1511497584788-876760111969?w=2000")
-        center/cover no-repeat;
-}
+        url("images/pubg-romantic-background.png");
 
-#brideGroom {
-    position: relative;
-    z-index: 5;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
-
 
 /* HERO LIGHT EFFECT */
 
@@ -387,15 +384,6 @@ button {
 
 /* RSVP SECTION */
 
-.rsvp {
-    background:
-        linear-gradient(
-            rgba(12, 20, 13, 0.95),
-            rgba(12, 20, 13, 0.95)
-        ),
-        url("https://images.unsplash.com/photo-1511497584788-876760111969?w=1500")
-        center/cover;
-}
 
 
 /* RSVP FORM */
@@ -910,5 +898,179 @@ footer p {
 @media (max-width: 600px) {
     .mission-bomb-button {
         width: 90%;
+    }
+}
+/* =====================================
+   MISI CINTA - BOMB INTRO SCREEN
+===================================== */
+
+#missionIntro {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(5, 15, 9, 0.88),
+            rgba(5, 15, 9, 0.94)
+        ),
+        url("pubg-romantic-background.png")
+        center/cover no-repeat;
+
+    transition:
+        opacity 0.8s ease,
+        visibility 0.8s ease;
+}
+
+#missionIntro.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-content {
+    width: 100%;
+    max-width: 550px;
+    padding: 25px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.intro-label {
+    color: #E8B64F;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.intro-content h1 {
+    color: #F5F0E5;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(42px, 8vw, 68px);
+    margin: 18px 0;
+    letter-spacing: 2px;
+}
+
+.intro-content h1 span {
+    color: #E8B64F;
+}
+
+.intro-description {
+    color: #F5F1E7;
+    font-size: 14px;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 6px #000;
+}
+
+/* BOM BUTTON */
+
+#bombButton {
+    display: block;
+    width: min(90%, 420px);
+    margin: 10px auto;
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#bombButton img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 12px 20px rgba(0,0,0,0.6));
+}
+
+#bombButton:hover {
+    transform: scale(1.05);
+}
+
+#bombButton:active {
+    transform: scale(0.94);
+}
+
+.intro-footer {
+    color: #E8B64F;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+}
+
+/* GOLDEN FLASH */
+
+#explosionEffect {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+
+    background: #FFD76A;
+    opacity: 0;
+
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+#missionIntro.detonating #explosionEffect {
+    animation: goldenExplosion 0.9s ease-out forwards;
+}
+
+#missionIntro.detonating #bombButton {
+    animation: bombShake 0.45s ease-in-out;
+}
+
+@keyframes goldenExplosion {
+    0% {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(1);
+        box-shadow: 0 0 30px 20px #E8B64F;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(45);
+        box-shadow: 0 0 100px 100px #E8B64F;
+    }
+}
+
+@keyframes bombShake {
+    0%, 100% { transform: rotate(0); }
+    20% { transform: rotate(-7deg); }
+    40% { transform: rotate(7deg); }
+    60% { transform: rotate(-5deg); }
+    80% { transform: rotate(5deg); }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .intro-content {
+        padding: 18px;
+    }
+
+    .intro-label {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    #bombButton {
+        width: min(95%, 340px);
+    }
+
+    .intro-footer {
+        font-size: 10px;
     }
 }
