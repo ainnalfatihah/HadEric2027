@@ -815,28 +815,62 @@ footer p {
 }
 
 
-/* PUBG WEDDING COUPLE */
+
+/* =====================================
+   PUBG COUPLE - RESPONSIVE POSITION
+===================================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
 .pubg-couple {
     position: absolute;
     right: 3%;
     bottom: 0;
     width: 350px;
+    max-width: 28%;
     z-index: 4;
     pointer-events: none;
 }
 
 .pubg-couple img {
+    display: block;
     width: 100%;
     height: auto;
-    display: block;
+    max-height: 500px;
     object-fit: contain;
+    object-position: bottom;
 }
 
-/* MOBILE */
-@media (max-width: 600px) {
+/* TABLET */
+@media (max-width: 768px) {
     .pubg-couple {
         width: 190px;
+        max-width: 35%;
         right: 0;
         bottom: 0;
+    }
+}
+
+/* MOBILE PHONE */
+@media (max-width: 600px) {
+
+    .pubg-couple {
+        width: 125px !important;
+        max-width: 32% !important;
+        height: auto;
+        right: 5px;
+        bottom: 5px;
+        z-index: 3;
+    }
+
+    .pubg-couple img {
+        width: 100% !important;
+        height: auto !important;
+        max-height: 210px;
+        object-fit: contain;
+        object-position: bottom;
     }
 }
