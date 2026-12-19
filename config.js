@@ -7,13 +7,10 @@
 const wedding = {
 
     // MAKLUMAT PENGANTIN
+      bride: "HADDAH",
+          groom: "ERIK",
 
-    groom: "ERIK",
-
-    bride: "HADDAH",
-
-
-    // TARIKH DAN MASA MAJLIS
+      // TARIKH DAN MASA MAJLIS
 
     // Format: Tahun-Bulan-HariTJam:Minit:Saat+08:00
     // Contoh tarikh sahaja untuk ujian.
