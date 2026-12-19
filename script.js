@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (brideGroom) {
         brideGroom.textContent =
-            wedding.groom + " & " + wedding.bride;
+            wedding.bride + " & " + wedding.groom;
     }
 
     if (weddingDate) {
@@ -312,6 +312,112 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
+
+/* =========================================
+   7. PAPAR UCAPAN DARIPADA GOOGLE SHEETS
+========================================= */
+
+const wishesList = document.getElementById("wishesList");
+
+const WISHES_URL =
+    "https://script.google.com/macros/s/AKfycbyWsu02-EQYjvgDuZHDtiAfffSRsNhAf1C7fKgf-urW4OvQqDI6YJlx-ctkK_eFNVKy/exec";
+
+function loadWishes() {
+
+    if (!wishesList) return;
+
+    const callbackName =
+        "wishesCallback_" + Date.now();
+
+    const script = document.createElement("script");
+
+    const timeout = setTimeout(function () {
+
+        cleanup();
+
+        wishesList.textContent =
+            "Ucapan belum dapat dimuatkan. Sila refresh halaman.";
+
+    }, 15000);
+
+    function cleanup() {
+
+        clearTimeout(timeout);
+        script.remove();
+        delete window[callbackName];
+
+    }
+
+    window[callbackName] = function (data) {
+        console.log("DATA UCAPAN DITERIMA:", data);
+
+        cleanup();
+
+        if (!data || data.result !== "success") {
+
+            wishesList.textContent =
+                "Maaf, ucapan tidak dapat dimuatkan.";
+
+            return;
+        }
+
+        wishesList.replaceChildren();
+
+        if (!data.messages || data.messages.length === 0) {
+
+            const empty = document.createElement("p");
+
+            empty.className = "empty-wishes";
+            empty.textContent =
+                "Jadilah yang pertama meninggalkan ucapan buat pengantin! ❤️";
+
+            wishesList.appendChild(empty);
+
+            return;
+        }
+
+       data.messages.forEach(function(wish) {
+  const card = document.createElement("article");
+  card.className = "wish-card";
+
+  const message = document.createElement("p");
+  message.className = "wish-message";
+  message.textContent = wish.message;
+
+  const name = document.createElement("div");
+  name.className = "wish-signature";
+  name.textContent = "— " + wish.name;
+
+  card.append(message, name);
+  wishesList.appendChild(card);
+});
+
+    };
+
+    script.onerror = function () {
+        console.error("Gagal memanggil Google Apps Script.");
+
+        cleanup();
+
+        wishesList.textContent =
+            "Ucapan tidak dapat dimuatkan buat masa ini.";
+
+    };
+
+    script.src =
+        WISHES_URL +
+        "?callback=" + callbackName +
+        "&t=" + Date.now();
+
+    document.body.appendChild(script);
+
+}
+
+// Muatkan ucapan apabila halaman dibuka
+loadWishes();
+
+// Refresh senarai ucapan setiap 60 saat
+setInterval(loadWishes, 60000);
 
     /* =====================================
        7. KONSOL STATUS

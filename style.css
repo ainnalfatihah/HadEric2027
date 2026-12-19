@@ -411,6 +411,17 @@ button {
     font-weight: 700;
 }
 
+.contact-info {
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.contact-info p {
+    margin-block: 0 !important;
+    padding-block: 1.5px !important;
+    line-height: 1.2 !important;
+}
 
 /* INFORMATION CARDS */
 
@@ -643,6 +654,7 @@ footer p {
 
     display: flex;
     justify-content: center;
+    line-height: 2;
     align-items: center;
 
     overflow: hidden;
@@ -1035,7 +1047,7 @@ footer p {
     }
 
     footer h2 {
-        font-size: 38px;
+        font-size: 38
     }
 
     footer p {
@@ -1098,4 +1110,124 @@ footer p {
         font-size: 20px;
     }
 
+}
+
+/* =========================================
+   WALL OF WISHES
+========================================= */
+
+.wishes {
+    width: 100%;
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(8, 18, 9, 0.55),
+            rgba(8, 18, 9, 0.78)
+        ),
+        url("images/love.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top: 1px solid rgba(229, 173, 57, 0.25);
+}
+
+.wishes-description {
+    color: #c6cec1;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 15px auto 35px;
+}
+
+#wishesList {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+
+    display: grid;
+    gap: 18px;
+}
+
+.wish-card {
+    text-align: left;
+    padding: 24px;
+
+    background: rgba(8, 17, 10, 0.8);
+    border: 1px solid rgba(229, 173, 57, 0.3);
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+
+    overflow-wrap: anywhere;
+}
+
+.wish-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.wish-name {
+    color: #E5AD39;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.wish-heart {
+    color: #E5AD39;
+    font-size: 18px;
+}
+
+.wish-message {
+    color: #F5F1E7;
+    font-size: 13px;
+    line-height: 1.9;
+    white-space: pre-wrap;
+}
+
+.loading-wishes,
+.empty-wishes {
+    color: #c6cec1;
+    font-size: 13px;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+
+    .wishes {
+        padding: 65px 16px;
+    }
+
+    .wish-card {
+        padding: 19px;
+    }
+
+    .wish-name {
+        font-size: 13px;
+    }
+
+    .wish-message {
+        font-size: 12px;
+    }
+
+}
+/* NAMA PEMBERI UCAPAN */
+
+.wish-signature {
+    width: 100%;
+    text-align: right;
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(229, 173, 57, 0.2);
+
+    color: #E5AD39;
+    font-family: Georgia, serif;
+    font-size: 12px;
+    font-style: italic;
+    letter-spacing: 0.8px;
+    font-weight: 500;
 }
