@@ -854,22 +854,32 @@ footer p {
     }
 }
 
-/* MOBILE PHONE */
-@media (max-width: 600px) {
 
-    .pubg-couple {
-        width: 125px !important;
-        max-width: 32% !important;
-        height: auto;
-        right: 5px;
-        bottom: 5px;
-        z-index: 3;
+/* FINAL MOBILE PUBG COUPLE FIX */
+
+@media screen and (max-width: 600px) {
+
+    .hero {
+        position: relative;
+        overflow: hidden;
     }
 
-    .pubg-couple img {
+    .hero .pubg-couple {
+        position: absolute !important;
+        width: 115px !important;
+        max-width: none !important;
+        height: auto !important;
+        right: 5px !important;
+        bottom: 5px !important;
+        z-index: 3;
+        transform: none !important;
+    }
+
+    .hero .pubg-couple img {
+        display: block;
         width: 100% !important;
         height: auto !important;
-        max-height: 210px;
+        max-height: 190px !important;
         object-fit: contain;
         object-position: bottom;
     }
