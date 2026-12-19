@@ -884,3 +884,31 @@ footer p {
         object-position: bottom;
     }
 }
+
+.mission-bomb-button {
+    display: block;
+    width: min(85%, 420px);
+    margin: 25px auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.mission-bomb-button img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.mission-bomb-button:hover {
+    transform: scale(1.05);
+}
+
+.mission-bomb-button:active {
+    transform: scale(0.94);
+}
+
+@media (max-width: 600px) {
+    .mission-bomb-button {
+        width: 90%;
+    }
+}
